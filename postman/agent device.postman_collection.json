@@ -1,0 +1,39 @@
+{
+	"info": {
+		"_postman_id": "6b38fd5b-55b5-4eec-ab7d-abdb9baecae7",
+		"name": "agent device",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40229061"
+	},
+	"item": [
+		{
+			"name": "devices info",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"ssuhrobabdurazzoqov2@gmail.com\",\n    \"password\": \"Suhrob123!\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3000/api/owner-course/signin",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"owner-course",
+						"signin"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
